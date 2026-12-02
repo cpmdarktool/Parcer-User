@@ -1,0 +1,24 @@
+services:
+  - type: web
+    name: nft-gift-bot
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python app.py
+    envVars:
+      - key: API_ID
+        sync: false
+      - key: API_HASH
+        sync: false
+      - key: SESSION_STRING
+        sync: false
+      - key: RENDER_URL
+        sync: false
+      - key: USE_LEVEL_FILTER
+        value: "false"
+      - key: MIN_LEVEL
+        value: "0"
+      - key: MAX_LEVEL
+        value: "3"
+      - key: DELAY_BETWEEN_USERS
+        value: "2"
+        
