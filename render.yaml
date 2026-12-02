@@ -1,15 +1,15 @@
 services:
   - type: web
-    name: nft-gift-bot
+    name: nft-parser-bot
     runtime: python
     buildCommand: pip install -r requirements.txt
-    startCommand: python app.py
+    startCommand: python bot.py
     envVars:
+      - key: BOT_TOKEN
+        sync: false
       - key: API_ID
         sync: false
       - key: API_HASH
-        sync: false
-      - key: SESSION_STRING
         sync: false
       - key: RENDER_URL
         sync: false
@@ -21,4 +21,3 @@ services:
         value: "3"
       - key: DELAY_BETWEEN_USERS
         value: "2"
-        
